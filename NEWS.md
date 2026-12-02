@@ -1,5 +1,7 @@
 # CoDaStereo (development version)
 
+* The companion paper is in press in *Physiological Reports*. README updated,
+  and `citation("CoDaStereo")` now gives both the paper and the software.
 * The hex logo now stands upright (pointy top and bottom), following the
   hex sticker standard; the cube no longer overlaps the wordmark. Favicons
   were regenerated from it.
