@@ -17,8 +17,8 @@
 >
 > Developed alongside:
 > Provete, D.B., Severgnini, M.R., Fernandes, C.E. & Franco-Belussi, L.
-> *A Practical Guide to using Compositional Data Analysis in Tissue Stereology
-> and Blood Cell Profile*. **Physiological Reports** (in review).
+> *A Practical Guide to Compositional Data Analysis in Tissue Stereology and
+> Blood Cell Profile*. **Physiological Reports** (in press).
 
 **Use it online, no installation needed:** <https://sxzbf8.short.gy/CoDaStereo>
 (the interface opens in English; add `?lang=pt` or `?lang=es` to the link for
@@ -199,15 +199,15 @@ none of their artwork or lyrics. The fonts are documented in
 ## How to cite
 
 If you use CoDaStereo in your research, please cite both the paper and
-the software:
+the software (`citation("CoDaStereo")` prints both):
 
 ```bibtex
 @article{provete2026codastreo,
   author  = {Provete, Diogo B. and Severgnini, Marcos R. and Fernandes, Carlos E. and Franco-Belussi, Lilian},
-  title   = {A Practical Guide to using Compositional Data Analysis in Tissue Stereology and Blood Cell Profile},
+  title   = {A Practical Guide to Compositional Data Analysis in Tissue Stereology and Blood Cell Profile},
   journal = {Physiological Reports},
   year    = {2026},
-  note    = {In review}
+  note    = {In press}
 }
 
 @software{provete2026codastreo_app,
